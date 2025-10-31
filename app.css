@@ -1,0 +1,162 @@
+/* --- Global & Typography --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* Light gray background */
+    color: #333;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+header {
+    text-align: left;
+    padding: 20px 0 0 10%; /* Adjust padding for visual alignment */
+}
+
+/* --- Navigation Bar (Beige) --- */
+nav {
+    display: flex;
+    justify-content: flex-start;
+    width: 50%; /* Width matching the content area */
+    margin-left: 439px;
+    background-color: #c9b78a; /* Beige/Tan color */
+    border-radius: 10px; /* Rounded top corners */
+    padding: 0 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item {
+    padding: 8px 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+/* --- Main Layout (Flexbox for Columns) --- */
+.main-content {
+    display: flex;
+    width: 80%;
+    margin: 0 auto 20px auto;
+    border-radius: 10px;
+    background-color: white; /* Give the entire content area a white background */
+    padding: 20px;
+    box-sizing: border-box; /* Include padding in width calculation */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.content-left {
+    flex: 3; /* e.g., 65-70% width */
+    margin-right: 20px;
+}
+
+.sidebar {
+    flex: 1; /* e.g., 30-35% width */
+}
+
+/* --- Left Column Sections (Orange Theme) --- */
+.section-box {
+    margin-bottom: 20px;
+    border: 1px solid #ddd; 
+    background-color: white;
+}
+
+.orange-header {
+    /* Specific orange bar style */
+    background-color: #f7a057; 
+    color: white;
+    font-size: 16px;
+    margin: 0;
+    padding: 5px 15px;
+}
+
+.box-content {
+    padding: 5px 15px 15px 15px; /* Padding for the white content area */
+}
+
+.quote {
+    font-style: italic;
+    font-size: 14px;
+    text-align: justify;
+}
+
+.source {
+    font-size: 12px;
+    text-align: right;
+    margin-top: 10px;
+    border-top: 1px dashed #ccc;
+    padding-top: 5px;
+}
+
+/* --- Right Column Sections (Gray Theme) --- */
+.savoir-plus, .rejoindre {
+    padding: 0;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    background-color: white;
+}
+
+.gray-header {
+    /* Specific gray bar style */
+    background-color: #d3d3d3; /* Light gray */
+    color: black;
+    font-size: 16px;
+    margin: 0;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
+.sidebar-content {
+    padding: 10px;
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+    /* Styles for the placeholder social icon boxes */
+    padding-bottom: 20px !important;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #4267B2; /* Facebook Blue */
+    color: white;
+    text-align: center;
+    line-height: 40px;
+    font-size: 20px;
+    border-radius: 5px;
+}
+
+.twitter {
+    background-color: #1DA1F2; /* Twitter Blue */
+}
+
+/* --- Footer (Beige) --- */
+footer {
+    text-align: center;
+    background-color: #c9b78a; /* Beige color, matching the nav bar */
+    padding: 10px 0;
+    color: #333;
+}
+
+.footer-text {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.contact-info a {
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-info {
+    font-size: 14px;
+    line-height: 1.5;
+}
